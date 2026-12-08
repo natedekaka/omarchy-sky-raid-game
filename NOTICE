@@ -1,0 +1,29 @@
+Sumber dan atribusi
+===================
+
+Karya asli
+----------
+"Sky Raid" (apps/simonschubert/sky-raid/app.owl) di store Omalauncher:
+  https://github.com/SimonSchubert/omarchy-widgets
+oleh Simon Schubert, dilisensikan MIT (lihat LICENSE).
+
+Efek suara (assets/*.ogg)
+--------------------------
+Berkas-berkas berikut berasal dari Google Sound Library
+(https://actions.google.com/sounds), dilisensikan Creative Commons
+Attribution 4.0 International (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/). Berkas-berkas ini
+dipangkas dan di-encode ulang (mono Opus) oleh penulis karya asli
+sebagaimana tertuang dalam komentar app.owl:
+
+  assets/power.ogg   - slide whistle up
+  assets/hit.ogg     - bullet hit car
+  assets/boom.ogg    - big explosion (cut off)
+  assets/warn.ogg    - spaceship alarm
+  assets/clear.ogg   - bugle tune
+  assets/over.ogg    - falling whistle
+
+Atribusi: Google Sound Library, CC BY 4.0.
+
+Suara sisanya (tembakan, ledakan kecil, tick, blip power-up, fanfare)
+disintesis saat runtime dengan WebAudio oleh kode porting ini.
