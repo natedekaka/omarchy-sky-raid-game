@@ -13,6 +13,22 @@ di-scroll GPU + sprite texture + instanced bullets) supaya gerakannya
 ringan. Suara efek besar memakai berkas asli dari karya asli; suara
 tembakan, ledakan kecil, dan efek lainnya disintesis dengan WebAudio.
 
+## Tentang pembuatan game ini
+
+- **Dibuat dengan skill Omarchy** — game ini dibangun memakai skill resmi
+  Omarchy **`omarchy-make-game`** (template dan kerangka Game Vibes):
+  layar judul/pause/game-over, loop fixed-step, penyimpanan skor, dan
+  cara kembali ke daftar Game Vibes mengikuti template tersebut.
+- **Diadopsi dari Omalauncher** — gameplay, sprite, palet tahap, rumus
+  tanah prosedural, string, dan suara efek besarnya saya ambil dan
+  adopsi/porting dari game **"Sky Raid"** yang ada di store Omalauncher,
+  karya Simon Schubert (MIT — lihat bagian lisensi di bawah), lalu
+  digambar ulang dengan three.js agar ringan dimainkan di desktop.
+
+> Built with Omarchy's `omarchy-make-game` skill. The game itself is
+> adopted and ported from "Sky Raid" in the Omalauncher store by
+> Simon Schubert (MIT).
+
 ## Cara install
 
 Di Omarchy, lewat menu **Install > Gaming > Game Vibes** lalu masukkan URL
