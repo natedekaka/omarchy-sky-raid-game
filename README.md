@@ -13,6 +13,10 @@ di-scroll GPU + sprite texture + instanced bullets) supaya gerakannya
 ringan. Suara efek besar memakai berkas asli dari karya asli; suara
 tembakan, ledakan kecil, dan efek lainnya disintesis dengan WebAudio.
 
+![Gameplay Sky Raid](screenshots/gameplay.png)
+
+*Gameplay — jet menembak fighter dan mengambil power-up di Tahap 1, Pantai Koral.*
+
 ## Tentang pembuatan game ini
 
 - **Dibuat dengan skill Omarchy** — game ini dibangun memakai skill resmi
@@ -28,6 +32,10 @@ tembakan, ledakan kecil, dan efek lainnya disintesis dengan WebAudio.
 > Built with Omarchy's `omarchy-make-game` skill. The game itself is
 > adopted and ported from "Sky Raid" in the Omalauncher store by
 > Simon Schubert (MIT).
+
+<img src="screenshots/title.png" alt="Layar judul Sky Raid dengan daftar tahap" width="720">
+
+*Layar judul — memilih tahap sebelum terbang.*
 
 ## Cara install
 
